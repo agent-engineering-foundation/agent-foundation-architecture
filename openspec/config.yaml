@@ -1,0 +1,4 @@
+open_spec:
+  version: 1
+  name: agent-foundation-architecture
+  description: OpenSpec configuration for architecture and governance artifacts.
