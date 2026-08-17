@@ -1,7 +1,7 @@
 # ADR-0002: Keep canonical cross-repository contracts in `agent-foundation-specifications`
 
 ## Status
-Proposed
+Accepted
 
 ## Context
 Cross-repository contracts must be maintained in a single canonical location to avoid duplicate definitions and version drift.

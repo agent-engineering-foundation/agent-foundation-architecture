@@ -1,7 +1,7 @@
 # ADR-0005: Use Markdown as required Phase 1 persistence
 
 ## Status
-Proposed
+Accepted
 
 ## Context
 Persistence must be simple, auditable, and easy to review for a first vertical slice.

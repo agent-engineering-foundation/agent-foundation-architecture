@@ -33,9 +33,15 @@ This repository does not implement agent or skill behavior. It documents the con
 
 ## Project status
 
-See the [Phase 1 Milestone 1 summary](phase-1-milestone-1-summary.md) for repository-specific
-completion evidence. Overall Phase 1 status is maintained in
-`agent-foundation-project-definition/phase-1/progress.md`.
+Agent Foundation is experimental and evolves through small, independently reviewed changes.
+
+- See [active OpenSpec changes](openspec/changes/README.md) for proposed and ongoing work.
+- See the [changelog](CHANGELOG.md) for released changes.
+- See [architecture decisions](adr/README.md) and [RFCs](rfc/README.md) for durable decisions and
+  material proposals.
+
+The [Phase 1 Milestone 1 summary](phase-1-milestone-1-summary.md) is retained as historical evidence
+for the `0.1.0` baseline; it is not an active project plan.
 
 ## Versioning
 

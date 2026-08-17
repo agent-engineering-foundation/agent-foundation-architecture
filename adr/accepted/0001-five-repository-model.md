@@ -1,7 +1,7 @@
 # ADR-0001: Use five repositories with explicit ownership boundaries
 
 ## Status
-Proposed
+Accepted
 
 ## Context
 Phase 1 requires a lightweight but modular structure that separates governance, contracts, agents, skills, and runtime infrastructure.

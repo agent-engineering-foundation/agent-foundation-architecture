@@ -1,7 +1,7 @@
 # ADR-0003: Use local-first Podman execution for Phase 1
 
 ## Status
-Proposed
+Accepted
 
 ## Context
 Phase 1 should be runnable by a new contributor on a local workstation with a reproducible environment.

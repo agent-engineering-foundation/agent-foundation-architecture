@@ -1,7 +1,7 @@
 # ADR-0004: Require deterministic conformance tests independent of a real model
 
 ## Status
-Proposed
+Accepted
 
 ## Context
 Agent and skill behavior must be verified by deterministic tests even when a real model endpoint is not available.
